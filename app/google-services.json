@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059666363222",
+    "project_id": "buildlevels-69a58",
+    "storage_bucket": "buildlevels-69a58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059666363222:android:6950a5bfee5fd7f6394cf7",
+        "android_client_info": {
+          "package_name": "com.buildleve.levesobuild"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_cSXJezfMu7hf9qoZdSSVZoo6njlQfh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
